@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Task Manager</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <div>
+
+                <h1 id="greeting">
+                    Good Evening 👋
+                </h1>
+
+                <p id="taskSummary">
+                    You have 0 tasks today
+                </p>
+
+            </div>
+
+            <button id="themeToggle">
+                🌙
+            </button>
+
+        </div>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search tasks...">
+
+        </div>
+
+        <!-- Dashboard -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <h3 id="totalTasks">0</h3>
+
+                <p>Total Tasks</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="completedTasks">0</h3>
+
+                <p>Completed</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="pendingTasks">0</h3>
+
+                <p>Pending</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="completionRate">0%</h3>
+
+                <p>Completion</p>
+
+            </div>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress-container">
+
+            <div id="progressBar">
+
+            </div>
+
+        </div>
+
+        <!-- Filters -->
+
+        <div class="filters">
+
+            <button
+                class="filter-btn active"
+                data-filter="all">
+
+                All
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="active">
+
+                Active
+
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="completed">
+
+                Completed
+
+            </button>
+
+        </div>
+
+        <!-- Task List -->
+
+        <ul id="todo-list">
+
+        </ul>
+
+    </div>
+
+    <!-- Floating Add Button -->
+
+    <button id="openAddModal"
+        class="fab">
+
+        +
+
+    </button>
+
+    <!-- Add Task Modal -->
+
+    <div id="taskModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <h2>Add New Task</h2>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Task Name">
+
+            <select id="taskCategory">
+
+                <option value="Study">
+                    📚 Study
+                </option>
+
+                <option value="UPSC">
+                    🎯 UPSC
+                </option>
+
+                <option value="Coding">
+                    💻 Coding
+                </option>
+
+                <option value="Personal">
+                    🏠 Personal
+                </option>
+
+            </select>
+
+            <select id="taskPriority">
+
+                <option value="High">
+                    🔴 High
+                </option>
+
+                <option value="Medium">
+                    🟡 Medium
+                </option>
+
+                <option value="Low">
+                    🟢 Low
+                </option>
+
+            </select>
+
+            <input
+                type="date"
+                id="taskDate">
+
+            <div class="modal-buttons">
+
+                <button id="saveTask">
+
+                    Save
+
+                </button>
+
+                <button id="cancelTask">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Edit Modal -->
+
+    <div id="editModal"
+        class="modal">
+
+        <div class="modal-content">
+
+            <h2>Edit Task</h2>
+
+            <input
+                type="text"
+                id="editTaskInput">
+
+            <div class="modal-buttons">
+
+                <button id="updateTask">
+
+                    Update
+
+                </button>
+
+                <button id="cancelEdit">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js">
+
+    </script>
+
+</body>
+
+</html>
